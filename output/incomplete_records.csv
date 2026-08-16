@@ -1,0 +1,101 @@
+record_id,sim_staff_id,sim_visit_date,num_missing,missing_criteria
+OUT-00218,STAFF-005,2026-05-01,3,staff_id_recorded; notes_complete; signature_present
+OUT-00499,STAFF-001,2026-05-08,2,signature_present; supervisor_reviewed
+OUT-00059,STAFF-038,2026-02-06,2,materials_distributed_logged; supervisor_reviewed
+OUT-00122,STAFF-026,2026-07-21,2,follow_up_scheduled; materials_distributed_logged
+OUT-00116,STAFF-027,2026-06-26,2,notes_complete; supervisor_reviewed
+OUT-00103,STAFF-012,2026-07-23,2,consent_form_signed; notes_complete
+OUT-00165,STAFF-014,2026-07-26,2,notes_complete; supervisor_reviewed
+OUT-00316,STAFF-028,2026-03-21,2,signature_present; supervisor_reviewed
+OUT-00314,STAFF-002,2026-01-11,2,follow_up_scheduled; notes_complete
+OUT-00455,STAFF-005,2026-01-22,2,notes_complete; materials_distributed_logged
+OUT-00443,STAFF-039,2026-03-08,2,follow_up_scheduled; supervisor_reviewed
+OUT-00205,STAFF-012,2026-02-12,2,contact_info_complete; outreach_type_recorded
+OUT-00277,STAFF-037,2026-02-02,1,follow_up_scheduled
+OUT-00292,STAFF-017,2026-07-29,1,signature_present
+OUT-00377,STAFF-014,2026-06-01,1,supervisor_reviewed
+OUT-00365,STAFF-009,2026-01-10,1,materials_distributed_logged
+OUT-00266,STAFF-001,2026-04-07,1,notes_complete
+OUT-00358,STAFF-007,2026-05-15,1,supervisor_reviewed
+OUT-00352,STAFF-019,2026-02-12,1,follow_up_scheduled
+OUT-00342,STAFF-039,2026-05-28,1,supervisor_reviewed
+OUT-00267,STAFF-036,2026-05-04,1,contact_info_complete
+OUT-00270,STAFF-034,2026-03-15,1,follow_up_scheduled
+OUT-00319,STAFF-039,2026-05-01,1,signature_present
+OUT-00318,STAFF-018,2026-02-08,1,contact_info_complete
+OUT-00273,STAFF-025,2026-05-25,1,materials_distributed_logged
+OUT-00275,STAFF-012,2026-07-11,1,supervisor_reviewed
+OUT-00387,STAFF-003,2026-06-20,1,supervisor_reviewed
+OUT-00302,STAFF-028,2026-01-27,1,notes_complete
+OUT-00381,STAFF-004,2026-05-12,1,materials_distributed_logged
+OUT-00412,STAFF-021,2026-01-10,1,location_recorded
+OUT-00391,STAFF-020,2026-04-25,1,contact_info_complete
+OUT-00446,STAFF-026,2026-01-14,1,follow_up_scheduled
+OUT-00497,STAFF-020,2026-03-14,1,location_recorded
+OUT-00490,STAFF-009,2026-04-08,1,follow_up_scheduled
+OUT-00480,STAFF-015,2026-01-13,1,staff_id_recorded
+OUT-00479,STAFF-040,2026-03-06,1,staff_id_recorded
+OUT-00473,STAFF-014,2026-05-30,1,follow_up_scheduled
+OUT-00463,STAFF-024,2026-01-31,1,location_recorded
+OUT-00459,STAFF-017,2026-06-10,1,notes_complete
+OUT-00457,STAFF-040,2026-06-16,1,signature_present
+OUT-00449,STAFF-024,2026-07-23,1,materials_distributed_logged
+OUT-00440,STAFF-015,2026-06-15,1,follow_up_scheduled
+OUT-00402,STAFF-019,2026-02-13,1,materials_distributed_logged
+OUT-00439,STAFF-007,2026-04-05,1,supervisor_reviewed
+OUT-00433,STAFF-034,2026-03-22,1,consent_form_signed
+OUT-00430,STAFF-026,2026-06-25,1,notes_complete
+OUT-00429,STAFF-013,2026-04-18,1,supervisor_reviewed
+OUT-00428,STAFF-028,2026-07-17,1,signature_present
+OUT-00422,STAFF-004,2026-06-26,1,supervisor_reviewed
+OUT-00413,STAFF-022,2026-05-08,1,signature_present
+OUT-00227,STAFF-008,2026-01-25,1,supervisor_reviewed
+OUT-00405,STAFF-006,2026-01-31,1,materials_distributed_logged
+OUT-00235,STAFF-013,2026-01-31,1,supervisor_reviewed
+OUT-00006,STAFF-030,2026-02-06,1,follow_up_scheduled
+OUT-00221,STAFF-015,2026-06-27,1,supervisor_reviewed
+OUT-00066,STAFF-035,2026-04-18,1,signature_present
+OUT-00121,STAFF-019,2026-03-24,1,supervisor_reviewed
+OUT-00118,STAFF-019,2026-06-30,1,notes_complete
+OUT-00113,STAFF-031,2026-05-13,1,location_recorded
+OUT-00101,STAFF-021,2026-06-16,1,supervisor_reviewed
+OUT-00099,STAFF-003,2026-07-06,1,participant_id_recorded
+OUT-00096,STAFF-031,2026-06-11,1,materials_distributed_logged
+OUT-00095,STAFF-023,2026-07-21,1,supervisor_reviewed
+OUT-00086,STAFF-026,2026-02-03,1,staff_id_recorded
+OUT-00070,STAFF-033,2026-02-26,1,visit_date_logged
+OUT-00063,STAFF-017,2026-07-31,1,notes_complete
+OUT-00219,STAFF-012,2026-07-19,1,consent_form_signed
+OUT-00060,STAFF-017,2026-04-27,1,participant_id_recorded
+OUT-00057,STAFF-035,2026-04-08,1,location_recorded
+OUT-00054,STAFF-001,2026-03-14,1,signature_present
+OUT-00049,STAFF-037,2026-05-31,1,staff_id_recorded
+OUT-00045,STAFF-006,2026-03-05,1,notes_complete
+OUT-00038,STAFF-035,2026-04-20,1,supervisor_reviewed
+OUT-00035,STAFF-027,2026-03-06,1,contact_info_complete
+OUT-00018,STAFF-009,2026-03-31,1,location_recorded
+OUT-00014,STAFF-036,2026-01-26,1,signature_present
+OUT-00126,STAFF-040,2026-02-26,1,contact_info_complete
+OUT-00129,STAFF-005,2026-01-12,1,supervisor_reviewed
+OUT-00137,STAFF-031,2026-03-04,1,signature_present
+OUT-00139,STAFF-032,2026-05-21,1,supervisor_reviewed
+OUT-00007,STAFF-011,2026-07-22,1,contact_info_complete
+OUT-00197,STAFF-037,2026-04-11,1,materials_distributed_logged
+OUT-00195,STAFF-004,2026-01-06,1,supervisor_reviewed
+OUT-00193,STAFF-012,2026-02-15,1,supervisor_reviewed
+OUT-00192,STAFF-034,2026-04-02,1,staff_id_recorded
+OUT-00191,STAFF-025,2026-07-20,1,supervisor_reviewed
+OUT-00190,STAFF-040,2026-06-08,1,materials_distributed_logged
+OUT-00183,STAFF-001,2026-03-27,1,follow_up_scheduled
+OUT-00182,STAFF-020,2026-07-09,1,contact_info_complete
+OUT-00178,STAFF-023,2026-05-14,1,signature_present
+OUT-00174,STAFF-039,2026-05-11,1,signature_present
+OUT-00171,STAFF-008,2026-04-19,1,signature_present
+OUT-00164,STAFF-029,2026-03-09,1,consent_form_signed
+OUT-00163,STAFF-037,2026-01-30,1,supervisor_reviewed
+OUT-00153,STAFF-027,2026-06-22,1,staff_id_recorded
+OUT-00152,STAFF-026,2026-04-04,1,consent_form_signed
+OUT-00146,STAFF-007,2026-04-22,1,follow_up_scheduled
+OUT-00143,STAFF-003,2026-01-24,1,notes_complete
+OUT-00142,STAFF-007,2026-05-15,1,notes_complete
+OUT-00215,STAFF-004,2026-07-26,1,visit_date_logged
